@@ -60,6 +60,7 @@ package[,package2] | type:value
 | `text:TEXT` | a visible view’s text or description contains TEXT |
 | `textsel:TEXT` | same, but selected |
 | `url:TEXT` | the browser address bar contains TEXT |
+| `webid:ID@SITE` | a web page of SITE shows an element with that HTML id (for players the address bar doesn’t reveal) |
 | `app` | blocks the whole app |
 
 Example: `com.google.android.youtube | id:reel_recycler`
