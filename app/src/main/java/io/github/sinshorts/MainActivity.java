@@ -201,9 +201,9 @@ public class MainActivity extends Activity implements SharedPreferences.OnShared
         section(page, L.t("Custom rules", "Reglas personalizadas"));
         LinearLayout custom = ui.card(page);
         custom.addView(ui.text(L.t("If an app changes and stops being blocked, add a rule here with the ID you see in diagnostic mode. "
-                        + "Format: package | type:value. Types: id, idsel (selected tab), text, textsel, url, app.",
+                        + "Format: package | type:value. Types: id, idsel (selected tab), text, textsel, url, webid, app.",
                 "Si una app cambia y deja de bloquearse, añade aquí una regla con el ID que veas en el modo diagnóstico. "
-                        + "Formato: paquete | tipo:valor. Tipos: id, idsel (pestaña seleccionada), text, textsel, url, app."), 14, ui.fgMuted, false));
+                        + "Formato: paquete | tipo:valor. Tipos: id, idsel (pestaña seleccionada), text, textsel, url, webid, app."), 14, ui.fgMuted, false));
         customRules = new EditText(this);
         customRules.setTypeface(Typeface.MONOSPACE);
         customRules.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);

@@ -56,6 +56,7 @@ paquete[,paquete2] | tipo:valor
 | `text:TEXTO` | una vista visible contiene ese texto o descripción |
 | `textsel:TEXTO` | igual, pero seleccionada |
 | `url:TEXTO` | la barra de direcciones del navegador contiene TEXTO |
+| `webid:ID@SITIO` | una página web de SITIO muestra un elemento con ese id de HTML (para reproductores que la barra de direcciones no delata) |
 | `app` | bloquea la app entera |
 
 Ejemplo: `com.google.android.youtube | id:reel_recycler`
